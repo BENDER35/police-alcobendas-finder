@@ -1,0 +1,14 @@
+/home/bender/Descargas/paginas_amarillas_polilocalco/PoliceContactos/obj/Debug/net10.0/PoliceContactos.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/paginas_amarillas_polilocalco/PoliceContactos/obj/Debug/net10.0/PoliceContactos.AssemblyInfoInputs.cache
+/home/bender/Descargas/paginas_amarillas_polilocalco/PoliceContactos/obj/Debug/net10.0/PoliceContactos.AssemblyInfo.cs
+/home/bender/Descargas/paginas_amarillas_polilocalco/PoliceContactos/obj/Debug/net10.0/PoliceContactos.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/paginas_amarillas_polilocalco/PoliceContactos/bin/Debug/net10.0/PoliceContactos
+/home/bender/Descargas/paginas_amarillas_polilocalco/PoliceContactos/bin/Debug/net10.0/PoliceContactos.deps.json
+/home/bender/Descargas/paginas_amarillas_polilocalco/PoliceContactos/bin/Debug/net10.0/PoliceContactos.runtimeconfig.json
+/home/bender/Descargas/paginas_amarillas_polilocalco/PoliceContactos/bin/Debug/net10.0/PoliceContactos.dll
+/home/bender/Descargas/paginas_amarillas_polilocalco/PoliceContactos/bin/Debug/net10.0/PoliceContactos.pdb
+/home/bender/Descargas/paginas_amarillas_polilocalco/PoliceContactos/obj/Debug/net10.0/PoliceContactos.dll
+/home/bender/Descargas/paginas_amarillas_polilocalco/PoliceContactos/obj/Debug/net10.0/refint/PoliceContactos.dll
+/home/bender/Descargas/paginas_amarillas_polilocalco/PoliceContactos/obj/Debug/net10.0/PoliceContactos.pdb
+/home/bender/Descargas/paginas_amarillas_polilocalco/PoliceContactos/obj/Debug/net10.0/PoliceContactos.genruntimeconfig.cache
+/home/bender/Descargas/paginas_amarillas_polilocalco/PoliceContactos/obj/Debug/net10.0/ref/PoliceContactos.dll
