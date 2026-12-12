@@ -70,3 +70,20 @@ Fuentes futuras podrían incluir:
 - Web oficial: https://www.alcobendas.org
 - Directorios públicos
 - APIs oficiales
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`PoliceContactos/PoliceContactos.csproj`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/police-alcobendas-finder.cmd` / `windows/police-alcobendas-finder.ps1`, o el proyecto .NET: `PoliceContactos/PoliceContactos.csproj` | `powershell -ExecutionPolicy Bypass -File windows\police-alcobendas-finder.ps1 --list` · `windows\police-alcobendas-finder.cmd` |
+| Android (APK) | `android/police-alcobendas-finder.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/police-alcobendas-finder.sh` | `bash termux/police-alcobendas-finder.sh --install` · `bash termux/police-alcobendas-finder.sh --list` · `bash termux/police-alcobendas-finder.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/police-alcobendas-finder · GitLab: https://gitlab.com/BENDER_5000/police-alcobendas-finder
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
