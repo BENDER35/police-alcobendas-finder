@@ -1,0 +1,3 @@
+id;tipo;nombre;cargo_area;telefono;email;linkedin;direccion;horario;notas;fuente;email_verificacion
+EMB-001;servicio;Policialocal;Contacto extraido del codigo preexistente;;policialocal@alcobendas.org;;;;"Extraido de PoliceContactos/Program.cs el 2026-12-13; verificar en fuente oficial antes de usarlo.";PoliceContactos/Program.cs;ok_mx
+EMB-002;servicio;Proximidad;Contacto extraido del codigo preexistente;;proximidad@alcobendas.org;;;;"Extraido de PoliceContactos/Program.cs el 2026-12-13; verificar en fuente oficial antes de usarlo.";PoliceContactos/Program.cs;ok_mx
